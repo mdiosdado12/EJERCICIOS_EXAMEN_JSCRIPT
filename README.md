@@ -1,1 +1,0 @@
-# Ejercicios examen JavaScript
