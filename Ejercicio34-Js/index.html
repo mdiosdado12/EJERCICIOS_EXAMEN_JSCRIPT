@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 34 - CRUD Alumnos</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+    <div id="añadir">
+        <h2>Añadir Alumno:</h2>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre"><br><br>
+
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos"><br><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad"><br><br>
+
+        <label for="curso">Curso:</label>
+        <input type="text" id="curso"><br><br>
+
+        <button id="btnAñadir">Añadir Alumno</button>
+    </div>
+
+    <hr>
+
+    <div id="acciones">
+        <h2>Buscar / Modificar / Eliminar por ID:</h2>
+        <input type="number" id="buscarId" placeholder="ID del alumno">
+        <button id="btnBuscar">Buscar</button>
+        <button id="btnActualizar">Actualizar</button>
+        <button id="btnEliminar">Eliminar</button>
+    </div>
+
+    <p id="mensaje"></p>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Apellidos</th>
+                <th>Edad</th>
+                <th>Curso</th>
+            </tr>
+        </thead>
+        <tbody id="tablaAlumnos"></tbody>
+    </table>
+
+    <script src="JS/Js.js"></script>
+</body>
+</html>
